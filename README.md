@@ -24,6 +24,16 @@ All endpoints (except `/health`) require the header `X-API-Key: <WORKER_API_KEY>
 - A Cloudflare account
 - An Adobe IMS client credential (client_id + client_secret) with `aem.frontend.all` scope
 
+#### Obtaining Adobe IMS Credentials
+
+1. Go to [Adobe Developer Console](https://developer.adobe.com/console)
+2. Create a new project (or select an existing one)
+3. Click **Add API** and select **EDS API** (Edge Delivery Services API)
+4. Choose **OAuth Server-to-Server** credential type
+5. Copy the **Client ID** and **Client Secret** — you'll use these as `CLIENT_ID` and `CLIENT_SECRET`
+
+**Important:** The technical account email associated with these credentials must have write permissions to the targeted DA project. Without proper permissions, API calls will return `403 Forbidden`. Grant access in DA by adding the technical account email to your project's collaborators.
+
 ### 1. Install dependencies
 
 ```bash
