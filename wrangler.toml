@@ -1,0 +1,14 @@
+name = "eds-api-worker"
+main = "src/index.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+IMS_TOKEN_URL = "https://ims-na1.adobelogin.com/ims/token/v3"
+IMS_SCOPE = "openid,AdobeID,additional_info.projectedProductContext,read_organizations,aem.frontend.all"
+DA_BASE_URL = "https://admin.da.live"
+FRANKLIN_ADMIN_URL = "https://admin.hlx.page"
+
+# Secrets — set via CLI, never stored here:
+#   wrangler secret put CLIENT_ID
+#   wrangler secret put CLIENT_SECRET
+#   wrangler secret put WORKER_API_KEY   (guards incoming requests)
